@@ -1,6 +1,6 @@
 # Cartographie du processus : prestation d'automatisation IA
 
-## ## 1. Contexte
+## 1. Contexte
 Je conçois des automatisations IA sur mesure pour les petites entreprises,
 les boutiques en ligne et les créateurs de contenu.
 Elles prennent en charge les tâches répétitives (suivi des demandes, relances,
