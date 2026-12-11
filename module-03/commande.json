@@ -1,0 +1,13 @@
+{
+    "nom": "Nadia Reyes",
+    "commande" :  1055,
+    "payee": true,
+    "suivi_envoye": true,
+    "statut": "expédiée",
+    "articles": ["maillot" , "pentalon" , "chemise"],
+    "livraison": {
+          "ville": "Brooklyn",
+          "transporteur":  "DHL",
+          "lien_suivi": "https://dhl.com/suivi/XK7781"
+     }
+}
